@@ -1,14 +1,14 @@
 [versions]
-agp = "9.4.1"
+agp = "9.5.3"
 coreKtx = "1.19.1"
 junit = "4.13.2"
 lifecycleRuntimeKtx = "2.11.0"
 activityCompose = "1.13.0"
 kotlin = "2.4.21"
-composeBom = "2026.09.00"
+composeBom = "2026.11.01"
 androidxPdf = "1.0.0-beta01"
-robolectric = "4.17"
-material = "1.13.0"
+robolectric = "4.18.1"
+material = "1.14.0"
 telephoto = "0.19.0"
 
 [libraries]
